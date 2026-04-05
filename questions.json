@@ -1,0 +1,70 @@
+[
+  {
+    "q": "How often do you identify the most important task before starting your day?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "When given multiple deadlines, how well do you decide which task to tackle first?",
+    "opts": [["Very well", 0], ["Fairly well", 1], ["Sometimes poorly", 2], ["Often poorly", 3], ["Very poorly", 4]]
+  },
+  {
+    "q": "How frequently do you create a to-do list or written plan for the day?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "How often do you finish the day feeling you completed the right tasks?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "When an urgent task appears unexpectedly, how easily can you reorganize your schedule?",
+    "opts": [["Very easily", 0], ["Fairly easily", 1], ["With some difficulty", 2], ["With great difficulty", 3], ["I cannot reorganize", 4]]
+  },
+  {
+    "q": "How often do you complete tasks in order of their importance rather than convenience?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "How frequently do you miss deadlines because you spent too long on lower-priority tasks?",
+    "opts": [["Never", 0], ["Rarely", 1], ["Sometimes", 2], ["Often", 3], ["Always", 4]]
+  },
+  {
+    "q": "How confident do you feel in your ability to manage a heavy workload?",
+    "opts": [["Very confident", 0], ["Fairly confident", 1], ["Somewhat confident", 2], ["Not very confident", 3], ["Not confident at all", 4]]
+  },
+  {
+    "q": "How often do you postpone important tasks in favour of easier or more enjoyable ones?",
+    "opts": [["Never", 0], ["Rarely", 1], ["Sometimes", 2], ["Often", 3], ["Always", 4]]
+  },
+  {
+    "q": "How frequently do you review and adjust your priorities throughout the day?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "How often do you find yourself with unfinished tasks from the day before?",
+    "opts": [["Never", 0], ["Rarely", 1], ["Sometimes", 2], ["Often", 3], ["Always", 4]]
+  },
+  {
+    "q": "How often do you switch between tasks without completing any of them fully?",
+    "opts": [["Never", 0], ["Rarely", 1], ["Sometimes", 2], ["Often", 3], ["Always", 4]]
+  },
+  {
+    "q": "How often does juggling multiple responsibilities affect your ability to think clearly?",
+    "opts": [["Never", 0], ["Rarely", 1], ["Sometimes", 2], ["Often", 3], ["Always", 4]]
+  },
+  {
+    "q": "How frequently do you break large tasks into smaller, manageable steps?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "How often do you struggle to say No to additional tasks when your workload is already full?",
+    "opts": [["Never", 0], ["Rarely", 1], ["Sometimes", 2], ["Often", 3], ["Always", 4]]
+  },
+  {
+    "q": "How often do you plan your next day's tasks the night before?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  },
+  {
+    "q": "How often do you feel satisfied with what you have accomplished by the end of the day?",
+    "opts": [["Always", 0], ["Often", 1], ["Sometimes", 2], ["Rarely", 3], ["Never", 4]]
+  }
+]
